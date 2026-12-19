@@ -1,4 +1,4 @@
-# LostAndFoundCampus
+# Lost And Found Campus
 
 Aplikasi desktop Java Swing untuk melaporkan dan mencari barang hilang / temuan di kampus.
 Tanpa database: data disimpan otomatis ke file `items.csv`. Latar belakangnya sebenarnya cukup dekat dengan keseharian kita, karena selama ini informasi barang hilang di kampus biasanya hanya disebarkan lewat grup chat sehingga mudah tenggelam oleh pesan lain, dan di sisi lain siapa pun juga bisa dengan mudah mengaku sebagai pemilik sebuah barang. Dari situ kami ingin membuat sistem yang datanya lebih rapi, dilengkapi peta kampus, dan punya proses serah terima yang diverifikasi langsung oleh admin.
