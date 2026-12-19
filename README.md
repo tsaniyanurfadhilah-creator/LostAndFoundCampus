@@ -3,7 +3,7 @@
 Aplikasi desktop Java Swing untuk melaporkan dan mencari barang hilang / temuan di kampus.
 Tanpa database: data disimpan otomatis ke file `items.csv`.
 
-## Cara menjalankan di IntelliJ IDEA
+## Cara menjalankan di Editor
 1. **File → Open** → pilih folder `CampusLostFound`.
 2. Klik kanan folder `src` → **Mark Directory as → Sources Root** (jika belum biru).
 3. **File → Project Structure → Project** → pilih SDK minimal **Java 11** (disarankan 17 atau 21).
@@ -70,3 +70,4 @@ src/
 | Inheritance | `Student`/`Admin` → `Account`; `LostItem`/`FoundItem` → `Item`; `StudentDashboard`/`AdminDashboard` → `Dashboard`; `AdminPanel` → `SearchPanel` |
 | Polymorphism | `item.getPickupLocation()` (FoundItem: pos penyimpanan, LostItem: tidak ada); `account.createDashboard()` membuat dashboard sesuai peran; `account.canSeeFullDetail()` (admin: semua, mahasiswa: laporan sendiri); `getPublicNote()` memberi petunjuk publik yang berbeda untuk barang hilang dan temuan; `getTypeLabel()`, `getCode()` berbeda untuk hilang/temuan |
 | Abstraction | Abstract class `Account`, `Item`, `Dashboard`; interface `Searchable`, `Refreshable` |
+<img width="1204" height="718" alt="Screenshot 2026-11-30 at 21 29 24" src="https://github.com/user-attachments/assets/f3de7dff-5761-4a1e-a50d-ac9dd7062280" />
