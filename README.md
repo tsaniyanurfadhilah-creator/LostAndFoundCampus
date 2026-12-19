@@ -23,7 +23,7 @@ berisi 11 data contoh. Hapus file itu jika ingin mengulang dari data contoh.
 | Mahasiswa | `L0125096` | `123456`  |
 
 ## Keamanan data laporan
-- **Tampilan publik dibatasi.** Tamu dan mahasiswa lain hanya melihat **nama barang, kategori, lokasi ditemukan, lokasi pengambilan, dan tanggal** (di tabel maupun panel detail). Kode, status, NIM pelapor, dan ciri-ciri hanya terlihat oleh admin dan oleh pelapornya sendiri di halaman Laporan Saya (di halaman Cari tetap versi publik), supaya orang lain tidak bisa menyalin ciri-ciri lalu mengaku sebagai pemilik.
+- **Tampilan publik dibatasi** sehingga tamu dan mahasiswa lain hanya melihat **nama barang, kategori, lokasi ditemukan, lokasi pengambilan, dan tanggal** (di tabel maupun panel detail). Kode, status, NIM pelapor, dan ciri-ciri hanya terlihat oleh admin dan oleh pelapornya sendiri di halaman Laporan Saya (di halaman Cari tetap versi publik), supaya orang lain tidak bisa menyalin ciri-ciri lalu mengaku sebagai pemilik.
 - **Dua jenis lokasi dipisah:** *lokasi ditemukan* (tempat barang ditemukan) dan *lokasi pengambilan* (pos tempat barang disimpan dan diambil pemilik).
 - **Pencarian publik hanya menampilkan barang temuan yang belum kembali**, dengan filter nama, lokasi (gedung), kategori, dan urutan. Filter jenis dan status hanya ada di halaman admin.
 - **Serah terima tercatat:** admin mengisi NIM penerima, tanggal, dan wajib mencentang bahwa KTM serta ciri-ciri sudah dicek.
